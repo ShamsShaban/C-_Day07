@@ -1,0 +1,15 @@
+D:\Tech.NET\C#_Day06\Task\solution\Problems_day07\Problems_day07\bin\Debug\net5.0\Problems_day07.exe
+D:\Tech.NET\C#_Day06\Task\solution\Problems_day07\Problems_day07\bin\Debug\net5.0\Problems_day07.deps.json
+D:\Tech.NET\C#_Day06\Task\solution\Problems_day07\Problems_day07\bin\Debug\net5.0\Problems_day07.runtimeconfig.json
+D:\Tech.NET\C#_Day06\Task\solution\Problems_day07\Problems_day07\bin\Debug\net5.0\Problems_day07.runtimeconfig.dev.json
+D:\Tech.NET\C#_Day06\Task\solution\Problems_day07\Problems_day07\bin\Debug\net5.0\Problems_day07.dll
+D:\Tech.NET\C#_Day06\Task\solution\Problems_day07\Problems_day07\bin\Debug\net5.0\Problems_day07.pdb
+D:\Tech.NET\C#_Day06\Task\solution\Problems_day07\Problems_day07\obj\Debug\net5.0\Problems_day07.GeneratedMSBuildEditorConfig.editorconfig
+D:\Tech.NET\C#_Day06\Task\solution\Problems_day07\Problems_day07\obj\Debug\net5.0\Problems_day07.AssemblyInfoInputs.cache
+D:\Tech.NET\C#_Day06\Task\solution\Problems_day07\Problems_day07\obj\Debug\net5.0\Problems_day07.AssemblyInfo.cs
+D:\Tech.NET\C#_Day06\Task\solution\Problems_day07\Problems_day07\obj\Debug\net5.0\Problems_day07.csproj.CoreCompileInputs.cache
+D:\Tech.NET\C#_Day06\Task\solution\Problems_day07\Problems_day07\obj\Debug\net5.0\Problems_day07.dll
+D:\Tech.NET\C#_Day06\Task\solution\Problems_day07\Problems_day07\obj\Debug\net5.0\refint\Problems_day07.dll
+D:\Tech.NET\C#_Day06\Task\solution\Problems_day07\Problems_day07\obj\Debug\net5.0\Problems_day07.pdb
+D:\Tech.NET\C#_Day06\Task\solution\Problems_day07\Problems_day07\obj\Debug\net5.0\Problems_day07.genruntimeconfig.cache
+D:\Tech.NET\C#_Day06\Task\solution\Problems_day07\Problems_day07\obj\Debug\net5.0\ref\Problems_day07.dll

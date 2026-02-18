@@ -1,0 +1,83 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Tech.NET\\C#_Day06\\Task\\solution\\Problems_day07\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9F93C673-3C46-4144-92A3-A7F65B7F56EC}|Problems_day07\\Problems_day07.csproj|d:\\tech.net\\c#_day06\\task\\solution\\problems_day07\\problems_day07\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F93C673-3C46-4144-92A3-A7F65B7F56EC}|Problems_day07\\Problems_day07.csproj|solutionrelative:problems_day07\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F93C673-3C46-4144-92A3-A7F65B7F56EC}|Problems_day07\\Problems_day07.csproj|d:\\tech.net\\c#_day06\\task\\solution\\problems_day07\\problems_day07\\parent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F93C673-3C46-4144-92A3-A7F65B7F56EC}|Problems_day07\\Problems_day07.csproj|solutionrelative:problems_day07\\parent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F93C673-3C46-4144-92A3-A7F65B7F56EC}|Problems_day07\\Problems_day07.csproj|d:\\tech.net\\c#_day06\\task\\solution\\problems_day07\\problems_day07\\child.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F93C673-3C46-4144-92A3-A7F65B7F56EC}|Problems_day07\\Problems_day07.csproj|solutionrelative:problems_day07\\child.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Child.cs",
+              "DocumentMoniker": "D:\\Tech.NET\\C#_Day06\\Task\\solution\\Problems_day07\\Problems_day07\\Child.cs",
+              "RelativeDocumentMoniker": "Problems_day07\\Child.cs",
+              "ToolTip": "D:\\Tech.NET\\C#_Day06\\Task\\solution\\Problems_day07\\Problems_day07\\Child.cs",
+              "RelativeToolTip": "Problems_day07\\Child.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAxwBUAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T12:41:01.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Parent.cs",
+              "DocumentMoniker": "D:\\Tech.NET\\C#_Day06\\Task\\solution\\Problems_day07\\Problems_day07\\Parent.cs",
+              "RelativeDocumentMoniker": "Problems_day07\\Parent.cs",
+              "ToolTip": "D:\\Tech.NET\\C#_Day06\\Task\\solution\\Problems_day07\\Problems_day07\\Parent.cs",
+              "RelativeToolTip": "Problems_day07\\Parent.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAwBoAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T12:40:39.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Tech.NET\\C#_Day06\\Task\\solution\\Problems_day07\\Problems_day07\\Program.cs",
+              "RelativeDocumentMoniker": "Problems_day07\\Program.cs",
+              "ToolTip": "D:\\Tech.NET\\C#_Day06\\Task\\solution\\Problems_day07\\Problems_day07\\Program.cs",
+              "RelativeToolTip": "Problems_day07\\Program.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAQwCcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T12:02:33.881Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
